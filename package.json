@@ -1,0 +1,14 @@
+{
+  "name": "outlook-mail-panel",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "worker",
+    "frontend"
+  ],
+  "scripts": {
+    "build": "npm --workspace worker run build && npm --workspace frontend run build",
+    "typecheck": "npm --workspace worker run typecheck && npm --workspace frontend run typecheck"
+  }
+}

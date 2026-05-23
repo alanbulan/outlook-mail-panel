@@ -1,0 +1,8 @@
+name = "outlook-mail-panel"
+pages_build_output_dir = "../frontend/dist"
+compatibility_date = "2026-05-01"
+
+[[services]]
+binding = "BACKEND"
+service = "outlook-mail-panel-api"
+environment = "production"

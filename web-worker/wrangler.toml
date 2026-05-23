@@ -1,0 +1,12 @@
+name = "outlook-mail-panel-web"
+main = "src/worker.ts"
+compatibility_date = "2026-05-01"
+keep_vars = true
+routes = [
+  { pattern = "hotmail.alanbulan.bond/*", zone_name = "alanbulan.bond" }
+]
+
+[assets]
+directory = "../frontend/dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"

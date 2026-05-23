@@ -1,0 +1,29 @@
+name = "outlook-mail-panel-api"
+main = "src/worker.ts"
+compatibility_date = "2026-05-01"
+compatibility_flags = ["nodejs_compat"]
+keep_vars = true
+routes = [
+  { pattern = "apihotmail.alanbulan.bond", custom_domain = true }
+]
+
+[vars]
+APP_ORIGIN = "https://hotmail.alanbulan.bond"
+MICROSOFT_TENANT = "consumers"
+MICROSOFT_CLIENT_ID = ""
+MICROSOFT_REDIRECT_URI = "https://apihotmail.alanbulan.bond/api/oauth/microsoft/callback"
+SYNC_PAGE_SIZE = "25"
+SYNC_MAX_MESSAGES_PER_ACCOUNT = "50"
+IMPORT_MAX_LINES = "500"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "outlook_mail_panel_db"
+database_id = "2bf1270a-f468-47ac-91bf-afca42bb30fb"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "d5d4273eb509417facc00fa714c2e438"
+
+[triggers]
+crons = ["*/10 * * * *"]

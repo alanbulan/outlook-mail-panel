@@ -1,0 +1,16 @@
+:root {
+  color-scheme: light;
+  --font-display: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --font-body: "Aptos", "Segoe UI", sans-serif;
+  --bg: #f3f0e9;
+  --panel: #fffdf8;
+  --panel-strong: #fbf3e4;
+  --ink: #191715;
+  --muted: #746c62;
+  --line: #ded4c4;
+  --accent: #1d4f91;
+  --accent-dark: #143a70;
+  --danger: #9c2d2d;
+  --success: #236142;
+  --shadow: 0 24px 80px rgba(55, 43, 30, 0.12);
+}
